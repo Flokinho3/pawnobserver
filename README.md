@@ -284,6 +284,10 @@ O RimWorld depende quase todo de um único núcleo do processador, por isso a pl
 - A câmera usa campos internos do RimWorld; uma atualização do jogo pode quebrá-la.
 - Compatibilidade com mods que alteram trabalhos ou recreação não foi verificada.
 
+## Licença
+
+[MIT](LICENSE). RimWorld é de propriedade da Ludeon Studios; este projeto não é afiliado a ela e não inclui arquivos do jogo.
+
 ## Código sem uso
 
 Mantido no projeto, mas desligado. Pode ser removido.
