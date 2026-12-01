@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimWorld Viewer Control</name>
+  <author>Local Project</author>
+  <packageId>local.viewercontrol.rimworld</packageId>
+  <description>Initial scaffold for controlling a RimWorld colonist through a local web interface.</description>
+</ModMetaData>

@@ -1,0 +1,14 @@
+# Build output (the downloadable packages are published as release files, not committed)
+bin/
+obj/
+dist/
+PawnObserver/Assemblies/
+*.pdb
+
+# Local tools and settings
+.vs/
+.vscode/
+.claude/
+*.user
+*.log
+.env

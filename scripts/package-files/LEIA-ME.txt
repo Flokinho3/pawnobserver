@@ -1,0 +1,10 @@
+PawnObserver - servidor local
+
+1. Instale o ".NET 8 - ASP.NET Core Runtime":
+   https://dotnet.microsoft.com/download/dotnet/8.0
+2. Instale e ative o mod PawnObserver no RimWorld 1.6.
+3. De um duplo clique em "Iniciar servidor.cmd".
+4. Carregue uma partida e abra http://127.0.0.1:5058
+
+Atencao: as ordens enviadas pela pagina alteram a partida. Salve antes.
+O servidor funciona somente no seu computador. Nao o exponha a rede ou a internet.

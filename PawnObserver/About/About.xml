@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>PawnObserver</name>
+  <author>Local Project</author>
+  <packageId>local.pawnobserver.rimworld</packageId>
+  <modVersion>0.1.0</modVersion>
+  <description>Lets viewers follow a colonist from a web page and give that colonist tasks. Needs the PawnObserver local server.
+
+WARNING: this mod changes your game. Viewer orders make colonists act. Save before using it. Orders can be switched off in the PawnObserver window (they are on every time the game starts).</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+</ModMetaData>

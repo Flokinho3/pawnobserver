@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171a1f">
+    <title>RimWorld Viewer Control</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <p class="eyebrow">RIMWORLD · VIEWER CONTROL</p>
+        <h1 id="colony-name">Visualização da colônia</h1>
+      </div>
+      <p id="connection-status" class="status" role="status">Conectando...</p>
+    </header>
+
+    <main class="layout">
+      <div class="column">
+      <section class="map-card" aria-label="Câmera do colono">
+        <div class="map-toolbar">
+          <strong>Câmera do colono</strong>
+          <span id="own-status" class="muted small" role="status"></span>
+        </div>
+        <canvas id="own-camera" width="800" height="450"></canvas>
+        <div id="roster" class="roster" aria-label="Escolher colono"></div>
+      </section>
+
+      <section class="map-card" aria-label="Tarefas do colono">
+        <div class="map-toolbar">
+          <strong>Tarefas</strong>
+          <span id="task-message" class="status" role="status"></span>
+        </div>
+        <p id="task-current" class="muted"></p>
+        <div id="task-tabs" class="roster" role="tablist" aria-label="Tipo de tarefa"></div>
+        <div id="task-list" class="task-list"></div>
+        <p id="task-extra" class="muted small"></p>
+      </section>
+
+      </div>
+
+      <aside id="panel" class="panel" aria-live="polite">
+        <p class="muted">Escolha um colono para ver os detalhes.</p>
+      </aside>
+    </main>
+
+    <p class="notice">As tarefas escolhidas aqui são enviadas ao jogo, que confere se o colono pode fazê-las.</p>
+
+    <script src="app.js"></script>
+    <script src="camera.js"></script>
+    <script src="tasks.js"></script>
+  </body>
+</html>
