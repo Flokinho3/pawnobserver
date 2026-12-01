@@ -44,7 +44,7 @@ O mod não precisa do Harmony. O projeto compila contra as DLLs do jogo, por pad
 
 ## Download
 
-Cada pacote vem com o seu próprio arquivo `.sha256`.
+Baixe na página de [Releases](https://github.com/Flokinho3/pawnobserver/releases). Cada pacote vem com o seu próprio arquivo `.sha256`.
 
 | Pacote | Conteúdo | Como usar |
 | --- | --- | --- |
